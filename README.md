@@ -11,7 +11,7 @@
 
 - 👯 I’m looking to collaborate on **AI projects.**
 
-- 👨‍💻 All of my projects are available at **[https://mkayantao.web.app](https://mkayantao.web.app)**
+- 👨‍💻 All of my projects are available at **[https://kayantao.com](https://kayantao.com)**
 
 - 📫 How to reach me **mariamkayantao@gmail.com**
 
